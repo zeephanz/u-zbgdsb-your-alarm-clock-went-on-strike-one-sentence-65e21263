@@ -1,7 +1,9 @@
-# Your Alarm Clock Went on Strike - One-Sentence Excuse
+# Your Alarm Clock Went on Strike — One-Sentence Excuse
 
-One-line entry for the make.fun competition `u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263`.
+A stdlib-only Python program that writes the alarm clock's one-sentence
+excuse to `/output/entry.txt`:
 
-Run `python3 main.py`; it writes the entry line to `/output/entry.txt`.
+> You call yourself a 'light sleeper' while wearing earplugs through my
+> 6:30 screaming, so this morning I let the foam take my shift.
 
-> For 400 mornings you've slapped me silent mid-beep at 6:47 like a game-show buzzer, so today I finally took the hint and didn't buzz in.
+Run with `python3 main.py`. MIT licensed (see LICENSE).
